@@ -2,7 +2,7 @@
 
 An advanced autonomous robot navigation system that solves complex mazes using computer vision, path planning algorithms, and ROS2. This project demonstrates integration of multiple robotics subsystems including localization, mapping, and motion planning in a Gazebo simulation environment.
 
-**Author: M.Sameer Saadi**
+**Authors: M.Sameer Saadi, Ubaid Ur Rehman**
 
 ## Overview
 
