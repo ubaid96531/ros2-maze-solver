@@ -1,0 +1,2 @@
+algorithm,computation_time_s,simulation_time_s,peak_memory_bytes,nodes_expanded,path_length
+greedy_bfs,0.000336,190.69459319114685,15784,79,79
